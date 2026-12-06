@@ -1,0 +1,17 @@
+{
+  "name": "Hidden Leveling",
+  "short_name": "Hidden Lvl",
+  "description": "Le Système qui transforme tes repas et tes séances en quêtes.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#01030F",
+  "theme_color": "#01030F",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
